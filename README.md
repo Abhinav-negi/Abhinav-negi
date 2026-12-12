@@ -34,6 +34,18 @@ Tools        →   Git
 
 ---
 
+### Things I've built
+
+| | |
+|---|---|
+| [**Transmute**](https://transmute-pi.vercel.app) | Free, private file converter in your browser: MP4 to MP3, HEIC to JPG, JPG to PDF. Nothing is uploaded. ([code](https://github.com/Abhinav-negi/transmute)) |
+| [**Meme Chess**](https://memechess-psi.vercel.app) | Play chess against Stockfish bots, and every blunder plays a meme on the board. ([code](https://github.com/Abhinav-negi/MemeChess)) |
+| [**Framer**](https://abhinav-negi.github.io/framer/) | Rule of thirds, golden ratio and cinema frame-line grids over your phone camera. ([code](https://github.com/Abhinav-negi/framer)) |
+
+All MIT licensed.
+
+---
+
 ### Now
 
 ```diff
