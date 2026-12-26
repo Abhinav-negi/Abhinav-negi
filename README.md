@@ -22,6 +22,55 @@ India 🇮🇳 &nbsp;·&nbsp; Building in public &nbsp;·&nbsp; Debugging in pri
 
 ---
 
+### Things I've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://transmute-pi.vercel.app"><img src="https://raw.githubusercontent.com/Abhinav-negi/transmute/main/docs/web.jpg" alt="Transmute"></a>
+<br><b>Transmute</b><br>Free, private file converter in your browser: MP4 to MP3, HEIC to JPG, JPG to PDF. Nothing is uploaded.<br><a href="https://transmute-pi.vercel.app">Open it</a> · <a href="https://github.com/Abhinav-negi/transmute">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://memechess-psi.vercel.app"><img src="https://raw.githubusercontent.com/Abhinav-negi/MemeChess/main/docs/screenshot.png" alt="Meme Chess"></a>
+<br><b>Meme Chess</b><br>Play chess against Stockfish bots, and every blunder plays a meme on the board.<br><a href="https://memechess-psi.vercel.app">Open it</a> · <a href="https://github.com/Abhinav-negi/MemeChess">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rewind-chess.vercel.app"><img src="https://raw.githubusercontent.com/Abhinav-negi/rewind/main/docs/screenshot.png" alt="Rewind"></a>
+<br><b>Rewind</b><br>Free chess.com game review: Stockfish grades every move, plus a coach built from your own mistakes.<br><a href="https://rewind-chess.vercel.app">Open it</a> · <a href="https://github.com/Abhinav-negi/rewind">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Abhinav-negi/vport"><img src="https://raw.githubusercontent.com/Abhinav-negi/vport/main/docs/night.png" alt="vport"></a>
+<br><b>vport</b><br>A small harbor for your laptop: see every open port, and start any of your projects in one click.<br><a href="https://github.com/Abhinav-negi/vport">Code</a>
+</td>
+</tr>
+</table>
+
+**For films and stories**
+
+| | |
+|---|---|
+| [**Framer**](https://abhinav-negi.github.io/framer/) | A director's viewfinder on your phone: rule of thirds, golden ratio and cinema frame lines over the live camera. ([code](https://github.com/Abhinav-negi/framer)) |
+| [**Lynch**](https://github.com/Abhinav-negi/blue-velvet) | Android app that organises loose story ideas into film, YouTube and Shorts projects. |
+| [**Screenplay**](https://github.com/Abhinav-negi/screenplay-app) | Write in standard screenplay format in the browser and export a PDF. |
+
+**For every day**
+
+| | |
+|---|---|
+| [**Slow TV**](https://abhinav-negi.github.io/slow-tv/) | Watch several shows at a slow pace: stops at story breaks, rests between seasons, keeps a weekly budget. ([code](https://github.com/Abhinav-negi/slow-tv)) |
+| [**Japanese Notebook Dojo**](https://abhinav-negi.github.io/japanese-notebook-dojo/) | Offline app for learning Japanese with a paper notebook: kana drills, word review, shadowing. ([code](https://github.com/Abhinav-negi/japanese-notebook-dojo)) |
+
+**From college and hackathons**
+
+| | |
+|---|---|
+| [**ShelterSim**](https://github.com/Abhinav-negi/shelter-sim) | Design a passive-solar shelter in 3D and see how warm it stays through a Ladakh winter night. Built for Smart India Hackathon. |
+| [**Digital Campus**](https://github.com/Abhinav-negi/digital-campus) | One college's class space for timetables, notices and attendance, plus a students-only Commons. |
+
+---
+
 ### Stack
 
 ```
@@ -31,19 +80,6 @@ Language     →   JavaScript · TypeScript · Java
 Data         →   MongoDB · PostgreSQL · Firebase
 Tools        →   Git
 ```
-
----
-
-### Things I've built
-
-| | |
-|---|---|
-| [**Transmute**](https://transmute-pi.vercel.app) | Free, private file converter in your browser: MP4 to MP3, HEIC to JPG, JPG to PDF. Nothing is uploaded. ([code](https://github.com/Abhinav-negi/transmute)) |
-| [**Meme Chess**](https://memechess-psi.vercel.app) | Play chess against Stockfish bots, and every blunder plays a meme on the board. ([code](https://github.com/Abhinav-negi/MemeChess)) |
-| [**Framer**](https://abhinav-negi.github.io/framer/) | Rule of thirds, golden ratio and cinema frame-line grids over your phone camera. ([code](https://github.com/Abhinav-negi/framer)) |
-| [**Rewind**](https://rewind-chess.vercel.app) | Free chess.com game review in your browser: Stockfish grades every move, plus a personal coach. ([code](https://github.com/Abhinav-negi/rewind)) |
-| [**Slow TV**](https://abhinav-negi.github.io/slow-tv/) | Watch several shows at a slow pace: stops at story breaks, rests between seasons, keeps a weekly budget. ([code](https://github.com/Abhinav-negi/slow-tv)) |
-| [**Japanese Notebook Dojo**](https://abhinav-negi.github.io/japanese-notebook-dojo/) | Offline app for learning Japanese with a paper notebook: kana drills, word review, shadowing. ([code](https://github.com/Abhinav-negi/japanese-notebook-dojo)) |
 
 ---
 
