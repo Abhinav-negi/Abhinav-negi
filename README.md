@@ -26,6 +26,12 @@ India 🇮🇳 &nbsp;·&nbsp; Building in public &nbsp;·&nbsp; Debugging in pri
 
 <table>
 <tr>
+<td colspan="2">
+<a href="https://github.com/Abhinav-negi/typewriter"><img src="https://raw.githubusercontent.com/Abhinav-negi/typewriter/main/docs/record-player.jpg" alt="Typewriter: a desk at night with a lamp, a black typewriter and a record player"></a>
+<br><b>Typewriter</b><br>A desk at night, a lamp and a black 1940s typewriter. Write on paper, bind your pages into books, and put a record on.<br><a href="https://github.com/Abhinav-negi/typewriter">Code</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://transmute-pi.vercel.app"><img src="https://raw.githubusercontent.com/Abhinav-negi/transmute/main/docs/web.jpg" alt="Transmute"></a>
 <br><b>Transmute</b><br>Free, private file converter in your browser: MP4 to MP3, HEIC to JPG, JPG to PDF. Nothing is uploaded.<br><a href="https://transmute-pi.vercel.app">Open it</a> · <a href="https://github.com/Abhinav-negi/transmute">Code</a>
@@ -59,6 +65,8 @@ India 🇮🇳 &nbsp;·&nbsp; Building in public &nbsp;·&nbsp; Debugging in pri
 
 | | |
 |---|---|
+| [**Doorstep**](https://github.com/Abhinav-negi/doorstep) | One-click installer for the apps you download on Linux: .deb, .rpm, AppImage, Flatpak and archives. |
+| [**All in one**](https://github.com/Abhinav-negi/all-in-one-extension) | Browser extension for a calmer YouTube, Instagram and Facebook: words instead of thumbnails, no Shorts or Reels. |
 | [**Slow TV**](https://abhinav-negi.github.io/slow-tv/) | Watch several shows at a slow pace: stops at story breaks, rests between seasons, keeps a weekly budget. ([code](https://github.com/Abhinav-negi/slow-tv)) |
 | [**Japanese Notebook Dojo**](https://abhinav-negi.github.io/japanese-notebook-dojo/) | Offline app for learning Japanese with a paper notebook: kana drills, word review, shadowing. ([code](https://github.com/Abhinav-negi/japanese-notebook-dojo)) |
 
