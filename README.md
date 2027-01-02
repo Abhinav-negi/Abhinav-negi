@@ -47,6 +47,13 @@ Actually deployed. Yes, I'm surprised too.
 
 ---
 
+### Music tools
+
+- [**Cue Studio**](https://abhinav-negi.github.io/cue-studio/) — score a film, write parts by hand or with an AI assistant, and export to Resolve ([code](https://github.com/Abhinav-negi/cue-studio))
+- [**Slicer**](https://abhinav-negi.github.io/slicer/) — isolate instruments locally with Demucs and open the stems in Cue Studio ([code](https://github.com/Abhinav-negi/slicer))
+
+---
+
 ### Now
 
 ```diff
